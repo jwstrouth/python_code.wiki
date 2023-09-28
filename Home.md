@@ -1,9 +1,9 @@
-Welcome to the python_code wiki!
+# Welcome to the python_code wiki!
 
-# python Notes
+## Python Notes
 
 [python basic notes](https://github.com/jwstrouth/python_code/wiki/python-basics)
 
-# references
+## References
 
 [Codecademy](https://www.codecademy.com/)
