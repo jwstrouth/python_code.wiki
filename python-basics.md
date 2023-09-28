@@ -1,4 +1,4 @@
-# Guido Van Rossum created python
+Guido Van Rossum created python
 
 # python3
 - easy to pickup
