@@ -1,16 +1,18 @@
-# Tkinter
+Tkinter
 
-# Under Fedora 38/37 install tkinter
+Under Fedora 38/37 install tkinter
 
-## sudo dnf install python3-tkinter
+sudo dnf install python3-tkinter
 
-## tkinter - Wrapper functions for Tcl/Tk.
-## https://docs.python.org/3.11/library/tkinter.html
+tkinter - Wrapper functions for Tcl/Tk
+
+[Tkinter](https://docs.python.org/3.11/library/tkinter.html)
 
 Tkinter provides classes which allow the display, positioning and control of widgets. Toplevel widgets are Tk and Toplevel. Other widgets are Frame, Label, Entry, Text, Canvas, Button, Radiobutton, Checkbutton, Scale, Listbox, Scrollbar, OptionMenu, Spinbox LabelFrame and PanedWindow.
 
 
-# To test
+To test
+
 ```
 ## run python
 [jamesstrouth@fedora ~]$ python
@@ -27,4 +29,5 @@ Type "help", "copyright", "credits" or "license" for more information.
 This will bring up tkinter GUI application.
 
 ![Screenshot from 2023-09-29 10-43-54](https://github.com/jwstrouth/python_code/assets/31066967/67fac235-0be7-4183-95cd-7e8bdfce6e67)
+
 
