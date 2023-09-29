@@ -6,7 +6,7 @@ sudo dnf install python3-tkinter
 
 tkinter - Wrapper functions for Tcl/Tk
 
-[Tkinter](https://docs.python.org/3.11/library/tkinter.html)
+[Tkinter Docs](https://docs.python.org/3.11/library/tkinter.html)
 
 Tkinter provides classes which allow the display, positioning and control of widgets. Toplevel widgets are Tk and Toplevel. Other widgets are Frame, Label, Entry, Text, Canvas, Button, Radiobutton, Checkbutton, Scale, Listbox, Scrollbar, OptionMenu, Spinbox LabelFrame and PanedWindow.
 
