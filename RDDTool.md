@@ -1,5 +1,4 @@
 RRDTool
-2024-02-21 04:43:13.838
 
 Round Robin Database Tool
 
