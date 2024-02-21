@@ -24,12 +24,12 @@ https://github.com/oetiker/rrdtool-1.x/tree/master
 
 - database is test.rrd
 - start time is 920804400
-- since epoch time 1/1/1970
+-    since epoch time 1/1/1970
 - variable
-- speed
-- DS is keyword for data source to enter variables
-- PDP primary data point
-- DST data source type
+-    speed
+-    DS is keyword for data source to enter variables
+-    PDP primary data point
+-    DST data source type
 
 ### Fedora Python Install
 
