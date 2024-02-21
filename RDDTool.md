@@ -23,14 +23,14 @@ Example
 
 rdtool create test.rrd --start 920804400 DS:speed:COUNTER:600:U:U: RRA:AVERAGE:0.5:1:24 RRA:AVERAGE:0.5:6:10
 
-• database is test.rrd
-• start time is 920804400
-∘ since epoch time 1/1/1970
-• variable
-∘ speed
-∘ DS is keyword for data source to enter variables
-∘ PDP primary data point
-∘ DST data source type
+- database is test.rrd
+- start time is 920804400
+- since epoch time 1/1/1970
+- variable
+- speed
+- DS is keyword for data source to enter variables
+- PDP primary data point
+- DST data source type
 
 fedora python install
 
