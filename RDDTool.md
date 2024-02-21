@@ -1,5 +1,3 @@
-# RRDTool
-
 ## Round Robin Database Tool
 
 ### Install
